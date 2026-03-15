@@ -1,0 +1,2 @@
+This file contains notes for Git version control experiment.
+Git helps developers track project changes.
